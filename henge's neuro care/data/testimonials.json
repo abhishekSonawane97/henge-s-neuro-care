@@ -1,0 +1,76 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "patientName": "Ashif",
+      "verified": true,
+      "timeAgo": "6 months ago",
+      "doctorName": "Dr. Vijay C R Reddy",
+      "doctorSpeciality": "General Surgeon",
+      "recommended": true,
+      "rating": 5,
+      "review": "I cannot recommend Dr. Vijay C highly enough! My wife recently underwent gallbladder surgery, and from our first consultation to the final post-operative check-up, Dr. Vijay provided an experience that was nothing short of exceptional. His friendly and calming demeanor was a blessing. The surgery was a complete success. My wife's recovery has been smooth and remarkably quick.",
+      "highlights": ["World-class surgical skill", "Compassionate bedside manner", "Quick recovery"]
+    },
+    {
+      "id": 2,
+      "patientName": "Masoom Agarwal",
+      "verified": true,
+      "timeAgo": "6 months ago",
+      "doctorName": "Dr. N. Jithendran",
+      "doctorSpeciality": "Plastic Surgeon",
+      "recommended": true,
+      "rating": 5,
+      "review": "I sustained a silencer injury on my right leg which had not healed for nearly two months. The skin grafting surgery was performed with excellent precision, and the overall experience was highly reassuring owing to the doctor's confident and positive approach. The treatment outcome has been successful, and I am currently recovering well.",
+      "highlights": ["Excellent precision", "Positive approach", "Successful outcome"]
+    },
+    {
+      "id": 3,
+      "patientName": "Jeevan A",
+      "verified": true,
+      "timeAgo": "8 months ago",
+      "doctorName": "Dr. Geetish",
+      "doctorSpeciality": "Orthopedic Surgeon",
+      "recommended": true,
+      "rating": 5,
+      "review": "I took my uncle to meet Dr Geetish as he had severe leg pain since the past 6 months. He listens to your problems very patiently, unlike other doctors who are always in a hurry. He's friendly and treats patients similarly to a friend. My uncle feels much better now and walks normally compared to before. I am satisfied with the doctor's treatment.",
+      "highlights": ["Patient listener", "Friendly approach", "Effective treatment"]
+    },
+    {
+      "id": 4,
+      "patientName": "Ramya S",
+      "verified": true,
+      "timeAgo": "3 months ago",
+      "doctorName": "Dr. Mithun N Oswal",
+      "doctorSpeciality": "Joint Replacement Surgeon",
+      "recommended": true,
+      "rating": 5,
+      "review": "My mother underwent knee replacement surgery by Dr. Mithun and the results have been outstanding. He explained the entire procedure beforehand, and his surgical expertise is clearly evident. The hospital staff was supportive throughout our stay. Highly recommend for orthopedic care.",
+      "highlights": ["Outstanding results", "Clear explanations", "Surgical expertise"]
+    },
+    {
+      "id": 5,
+      "patientName": "Karthik R",
+      "verified": true,
+      "timeAgo": "4 months ago",
+      "doctorName": "Dr. Ramnaresh Soudri",
+      "doctorSpeciality": "Cardiologist",
+      "recommended": true,
+      "rating": 5,
+      "review": "Had a cardiac checkup with Dr. Ramnaresh and was extremely impressed by his thorough examination and detailed explanation of my heart condition. He took time to address all my concerns and recommended a treatment plan that has significantly improved my health. Excellent cardiologist!",
+      "highlights": ["Thorough examination", "Detailed explanations", "Effective treatment"]
+    },
+    {
+      "id": 6,
+      "patientName": "Priya M",
+      "verified": true,
+      "timeAgo": "5 months ago",
+      "doctorName": "Dr. Sunita Pawar Shekokar",
+      "doctorSpeciality": "Gynecologist",
+      "recommended": true,
+      "rating": 4,
+      "review": "Dr. Sunita provided excellent prenatal care throughout my pregnancy. Her experience and calm demeanor made the entire journey comfortable. She was always available for queries and her guidance during delivery was exceptional. The hospital facilities are modern and well-maintained.",
+      "highlights": ["Excellent prenatal care", "Always available", "Modern facilities"]
+    }
+  ]
+}

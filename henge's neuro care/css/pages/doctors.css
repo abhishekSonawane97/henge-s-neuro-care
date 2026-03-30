@@ -1,0 +1,142 @@
+/* =====================================================================
+   DOCTORS LISTING PAGE STYLES
+   ===================================================================== */
+
+.doctors-hero {
+  background: var(--color-primary-gradient);
+  padding: var(--space-5xl) 0;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.doctors-hero h1 {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.doctors-hero p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: var(--font-size-lg);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Filter Bar */
+.filter-bar {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-divider);
+  padding: var(--space-xl) 0;
+  position: sticky;
+  top: var(--navbar-height);
+  z-index: 50;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-bar .container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.filter-bar .search-box {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+}
+
+.filter-bar .search-box input {
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  padding-left: 40px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-base);
+  font-family: var(--font-family);
+  transition: border-color var(--transition-fast);
+  outline: none;
+}
+
+.filter-bar .search-box input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(11, 94, 215, 0.1);
+}
+
+.filter-bar .search-box .search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--font-size-sm);
+  pointer-events: none;
+}
+
+.filter-bar select {
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  background: var(--color-white);
+  color: var(--color-text-primary);
+  min-width: 180px;
+  cursor: pointer;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath fill='%236B7280' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+.filter-bar select:focus {
+  border-color: var(--color-primary);
+}
+
+.filter-bar .result-count {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Doctors Grid */
+.doctors-listing {
+  padding: var(--space-4xl) 0 var(--space-6xl);
+}
+
+.doctors-listing .doctor-card {
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+}
+
+.no-results {
+  text-align: center;
+  padding: var(--space-6xl) var(--space-xl);
+  color: var(--color-text-secondary);
+}
+
+.no-results .no-results-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-lg);
+}
+
+.no-results h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.no-results p {
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 768px) {
+  .filter-bar .container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-bar select {
+    min-width: 100%;
+  }
+}

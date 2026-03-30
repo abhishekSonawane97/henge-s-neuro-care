@@ -1,0 +1,92 @@
+{
+  "specialities": [
+    {
+      "id": "general-surgery",
+      "name": "General Surgery",
+      "icon": "🔬",
+      "doctorCount": 5,
+      "description": "Comprehensive surgical care including laparoscopic, bariatric, and proctological procedures by experienced surgeons.",
+      "conditions": ["Gallbladder Surgery", "Hernia Repair", "Appendectomy", "Laparoscopic Procedures", "Bariatric Surgery"]
+    },
+    {
+      "id": "gynecology-obstetrics",
+      "name": "Gynecology & Obstetrics",
+      "icon": "👶",
+      "doctorCount": 5,
+      "description": "Complete women's health services from routine check-ups to complex gynecological surgeries and high-risk pregnancy management.",
+      "conditions": ["Normal & Caesarean Delivery", "High-Risk Pregnancy", "Infertility Treatment", "Laparoscopic Gynecology", "PCOS Management"]
+    },
+    {
+      "id": "urology",
+      "name": "Urology",
+      "icon": "🏥",
+      "doctorCount": 5,
+      "description": "Expert diagnosis and treatment for urinary tract disorders, kidney diseases, and male reproductive health issues.",
+      "conditions": ["Kidney Stones", "Prostate Disorders", "Urinary Tract Infections", "Male Infertility", "Reconstructive Urology"]
+    },
+    {
+      "id": "laparoscopic-surgery",
+      "name": "Laparoscopic Surgery",
+      "icon": "💉",
+      "doctorCount": 4,
+      "description": "Minimally invasive surgical procedures with faster recovery times, reduced scarring, and shorter hospital stays.",
+      "conditions": ["Laparoscopic Cholecystectomy", "Laparoscopic Appendectomy", "Laparoscopic Hernia Repair", "Laparoscopic Hysterectomy"]
+    },
+    {
+      "id": "orthopedics",
+      "name": "Orthopedics",
+      "icon": "🦴",
+      "doctorCount": 4,
+      "description": "Advanced bone and joint care including joint replacements, sports injuries, and spine conditions by specialized surgeons.",
+      "conditions": ["Joint Replacement", "Sports Injuries", "Fracture Management", "Arthroscopy", "Spine Disorders"]
+    },
+    {
+      "id": "ent",
+      "name": "Ear, Nose & Throat (ENT)",
+      "icon": "👂",
+      "doctorCount": 3,
+      "description": "Specialized treatment for ear, nose, throat, and head-neck disorders using modern diagnostic and surgical techniques.",
+      "conditions": ["Sinusitis", "Tonsillitis", "Hearing Loss", "Nasal Polyps", "Sleep Apnea"]
+    },
+    {
+      "id": "internal-medicine",
+      "name": "Internal Medicine",
+      "icon": "🩺",
+      "doctorCount": 3,
+      "description": "Comprehensive diagnosis and management of adult diseases, chronic conditions, and preventive healthcare.",
+      "conditions": ["Diabetes Management", "Hypertension", "Respiratory Disorders", "Infectious Diseases", "Preventive Health"]
+    },
+    {
+      "id": "neurosurgery",
+      "name": "Neurosurgery",
+      "icon": "🧠",
+      "doctorCount": 3,
+      "description": "Advanced surgical treatment for brain, spine, and nervous system conditions by highly experienced neurosurgeons.",
+      "conditions": ["Brain Tumors", "Spine Surgery", "Head Injuries", "Nerve Compression", "Cerebrovascular Disorders"]
+    },
+    {
+      "id": "plastic-surgery",
+      "name": "Plastic Surgery",
+      "icon": "✨",
+      "doctorCount": 3,
+      "description": "Expert reconstructive and cosmetic procedures including burn management, trauma reconstruction, and aesthetic enhancements.",
+      "conditions": ["Reconstructive Surgery", "Burns Management", "Cosmetic Procedures", "Scar Revision", "Hand Surgery"]
+    },
+    {
+      "id": "spine-surgery",
+      "name": "Spine Surgery",
+      "icon": "🔧",
+      "doctorCount": 3,
+      "description": "Specialized treatment for all types of spinal disorders including minimally invasive spine surgeries.",
+      "conditions": ["Disc Herniation", "Spinal Stenosis", "Scoliosis", "Spine Fractures", "Minimally Invasive Spine Surgery"]
+    },
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "icon": "❤️",
+      "doctorCount": 1,
+      "description": "Comprehensive heart care including diagnostics, interventional cardiology, and management of cardiovascular conditions.",
+      "conditions": ["Heart Disease", "Hypertension", "Cardiac Catheterization", "Echocardiography", "Preventive Cardiology"]
+    }
+  ]
+}

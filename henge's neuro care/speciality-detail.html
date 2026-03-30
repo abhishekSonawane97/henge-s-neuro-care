@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speciality Detail | Sai Thunga Hospitals</title>
+  <meta name="description" content="View our expertise in specific medical specialism. Find the right specialist and learn more about treatment options at Sai Thunga Hospitals.">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/pages/specialities.css">
+</head>
+<body data-page="speciality-detail">
+
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="page-hero">
+      <div class="mesh-gradient"></div>
+      <div class="container">
+        <h1 id="speciality-name">Speciality Detail</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> / <a href="specialities.html">Specialities</a> / <span id="breadcrumb-current">Detail</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="speciality-detail-section">
+      <div class="container">
+        <!-- The old hero content is removed, but the container and subsequent content remains -->
+        <div class="speciality-content-grid">
+          <!-- Main details side -->
+          <div class="speciality-main-details">
+            <div class="speciality-block reveal">
+              <h2>What we treat</h2>
+              <div class="conditions-list" id="spec-conditions"></div>
+            </div>
+
+            <h2 class="department-doctors-title reveal">Meet Our Specialists</h2>
+            <div class="grid grid-2" id="spec-doctors-list">
+              <!-- Loaded by JS -->
+            </div>
+          </div>
+
+          <!-- Sidebar CTA -->
+          <aside class="speciality-sidebar reveal">
+            <div class="sidebar-cta-card">
+              <h2>Need Help?</h2>
+              <p>Book an appointment today and get the care you deserve.</p>
+              <a href="doctors.html" class="btn btn-hero-primary" style="width: 100%; justify-content: center; margin-bottom: var(--space-md); filter: none;">Book Appointment</a>
+              <a href="tel:+919876543210" class="btn-hero-secondary" style="width: 100%; justify-content: center; backdrop-filter: none; border-color: rgba(255, 255, 255, 0.4); filter: none;">📞 Call Now</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/speciality-detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors | Sai Thunga Hospitals - Expert Specialists in Bangalore</title>
+  <meta name="description" content="Meet our 38 expert doctors at Sai Thunga Hospitals. Cardiologists, Neurosurgeons, Orthopedists, Gynecologists and more. Book an appointment today.">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/pages/doctors.css">
+</head>
+<body data-page="doctors">
+
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="page-hero">
+      <div class="mesh-gradient"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1>Meet Our Doctors</h1>
+          <div class="breadcrumb">
+            <a href="index.html">Home</a> / <span>Our Doctors</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar" id="filter-bar">
+      <div class="container">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="doctor-search" placeholder="Search by doctor name..." autocomplete="off">
+        </div>
+        <select id="speciality-filter">
+          <option value="">All Specialities</option>
+        </select>
+        <span class="result-count" id="result-count"></span>
+      </div>
+    </div>
+
+    <!-- Doctors Grid -->
+    <section class="doctors-listing">
+      <div class="container">
+        <div class="grid grid-3" id="doctors-list">
+          <!-- Loaded by JS -->
+        </div>
+        <div id="no-results" style="display:none;">
+          <div class="no-results">
+            <div class="no-results-icon">🔍</div>
+            <h3>No doctors found</h3>
+            <p>Try adjusting your search or filter criteria</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/doctors.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+/* =====================================================================
+   DOCTOR DETAIL PAGE STYLES
+   ===================================================================== */
+
+.doctor-detail-section {
+  padding: 120px 0 var(--space-7xl);
+  background: var(--color-bg-alt);
+}
+
+.doctor-detail-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: var(--space-4xl);
+  align-items: start;
+}
+
+/* Sidebar Profile Card */
+.profile-sidebar {
+  position: sticky;
+  top: calc(var(--navbar-height) + var(--space-xl));
+}
+
+.profile-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-divider);
+}
+
+.profile-image {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-content {
+  padding: var(--space-2xl);
+}
+
+.profile-content h1 {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary);
+  line-height: 1.1;
+}
+
+.profile-speciality {
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+  color: var(--color-primary-accent);
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+
+.profile-qualification {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  line-height: 1.4;
+  margin-bottom: var(--space-xl);
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.stat-box {
+  background: var(--color-bg-alt);
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.stat-box .label {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.stat-box .value {
+  display: block;
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.profile-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Main Content Area */
+.doctor-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xl);
+}
+
+.content-block {
+  background: var(--color-white);
+  padding: var(--space-4xl);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-divider);
+  box-shadow: var(--shadow-sm);
+}
+
+.content-block h2 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  color: var(--color-text-primary);
+}
+
+.content-block h2::before {
+  content: '';
+  width: 4px;
+  height: 24px;
+  background: var(--color-primary-accent);
+  border-radius: 4px;
+}
+
+.about-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+/* Availability Grid */
+.availability-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.timing-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.timing-item:last-child {
+  border-bottom: none;
+}
+
+.timing-day {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.timing-hours {
+  color: var(--color-primary-accent);
+  font-weight: 600;
+}
+
+.container--luxury {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-5xl) var(--space-xl);
+  position: relative;
+  z-index: 10;
+}
+
+.luxury-calendar-wrapper {
+  background: rgba(255, 255, 255, 0.9);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-2xl);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.booking-luxury-section {
+  position: relative;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.booking-luxury-section .mesh-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 70% 30%, #ecfdf5 0%, transparent 50%),
+              radial-gradient(circle at 30% 70%, #f0fdfa 0%, transparent 50%),
+              radial-gradient(circle at 50% 50%, #ffffff 0%, transparent 100%);
+  filter: blur(80px);
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.fees-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-primary-light);
+  padding: var(--space-xl) var(--space-2xl);
+  border-radius: var(--radius-lg);
+  margin-top: var(--space-lg);
+}
+
+.fees-label {
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  color: var(--color-text-primary);
+}
+
+.fees-amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary-accent);
+}
+
+/* Patient Reviews */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.review-card {
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.review-card:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.reviewer-name {
+  font-weight: 600;
+  font-size: var(--font-size-base);
+}
+
+.review-date {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+
+.review-rating {
+  margin-bottom: var(--space-sm);
+}
+
+.review-text {
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .doctor-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    position: static;
+  }
+
+  .profile-card {
+    display: flex;
+    align-items: center;
+  }
+
+  .profile-image {
+    width: 250px;
+    height: 250px;
+  }
+
+  .profile-content {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    flex-direction: column;
+  }
+
+  .profile-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .content-block {
+    padding: var(--space-2xl);
+  }
+
+  .doctor-detail-section {
+    padding: var(--space-xl) 0 var(--space-5xl);
+  }
+}

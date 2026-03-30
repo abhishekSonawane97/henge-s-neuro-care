@@ -1,0 +1,178 @@
+/* =====================================================================
+   SPECIALITIES PAGE STYLES
+   ===================================================================== */
+
+.specialities-hero {
+  background: var(--color-primary-gradient);
+  padding: var(--space-5xl) 0;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.specialities-hero h1 {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.specialities-hero p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: var(--font-size-lg);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.specialities-grid {
+  padding: var(--space-4xl) 0 var(--space-6xl);
+}
+
+.specialities-grid .speciality-card {
+  height: 100%;
+}
+
+.specialities-grid .speciality-card .btn-ghost {
+  margin-top: var(--space-md);
+}
+
+/* Speciality Detail Content */
+.speciality-detail-section {
+  padding: var(--space-5xl) 0 var(--space-7xl);
+  background: var(--color-bg-alt);
+}
+
+.speciality-detail-hero {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4xl);
+  margin-bottom: var(--space-4xl);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3xl);
+}
+
+.speciality-detail-icon {
+  width: 100px;
+  height: 100px;
+  background: var(--color-primary-light);
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.speciality-detail-info h1 {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary);
+}
+
+.speciality-detail-info p {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.speciality-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: var(--space-4xl);
+}
+
+.speciality-block {
+    background: var(--color-white);
+    padding: var(--space-4xl);
+    border-radius: var(--radius-xl);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.speciality-block h2 {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-xl);
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    color: var(--color-text-primary);
+}
+
+.speciality-block h2::before {
+    content: '';
+    width: 4px;
+    height: 24px;
+    background: var(--color-primary);
+    border-radius: 4px;
+}
+
+.conditions-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.condition-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-bg-alt);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.condition-item::before {
+  content: '✓';
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+/* Department Doctors Section */
+.department-doctors-title {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-xl);
+}
+
+/* Sidebar Call to Actions on Speciality detail */
+.speciality-sidebar {
+  position: sticky;
+  top: calc(var(--navbar-height) + var(--space-xl));
+}
+
+.sidebar-cta-card {
+  background: var(--color-primary-gradient);
+  color: var(--color-white);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+}
+
+.sidebar-cta-card h2 {
+    color: var(--color-white);
+    margin-bottom: var(--space-sm);
+}
+
+.sidebar-cta-card p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-xl);
+}
+
+@media (max-width: 1024px) {
+  .speciality-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .speciality-detail-hero {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .conditions-list {
+    grid-template-columns: 1fr;
+  }
+}
